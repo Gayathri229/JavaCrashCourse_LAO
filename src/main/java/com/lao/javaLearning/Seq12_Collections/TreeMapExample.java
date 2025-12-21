@@ -19,7 +19,7 @@ public class TreeMapExample {
 
         System.out.println(placesInTrichy);
 
-//        placesInTrichy.put(null, "Melaputhur"); // not allowed. Throws Null Pointer Exception.
+//        placesInTrichy.put(null, "Melaputhur"); // NULL key not allowed in TreeMap. Throws Null Pointer Exception.
 
 
 
